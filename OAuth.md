@@ -92,3 +92,8 @@ The response will be a JSON response in this format:
 `token_type`: This will always be bearer, even if it changes it won't matter  
 `expires_in`: The amount of time until the refresh token expires, you can just ignore this and check the response from API requests to 
 see if the token is still valid  
+
+## 5. Making API Requests
+To make an API request you need to authenticate by specifying the SerbleAuth header.  
+`SerbleAuth: App <ACCESS_TOKEN>`  
+Substitute <ACCESS_TOKEN> with a valid access token you obtained in either step 3 or 4.
